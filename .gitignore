@@ -1,0 +1,25 @@
+﻿# Compiled applications
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Build directories
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Sensitive configuration
+.env
+.env.*
+
+# Local application data
+settings.xml
+settings.xml.tmp
+DemoJournals/
+*.log
